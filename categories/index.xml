@@ -1,27 +1,33 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>Categories on A1ph4x</title>
-        <link>https://A1ph4x.gihub.io/categories/</link>
+        <link>https://A1ph4x.github.io/categories/</link>
         <description>Recent content in Categories on A1ph4x</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-cn</language>
-        <lastBuildDate>Thu, 04 Jun 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://A1ph4x.gihub.io/categories/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://A1ph4x.github.io/categories/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>工具配置</title>
+            <link>https://A1ph4x.github.io/categories/%E5%B7%A5%E5%85%B7%E9%85%8D%E7%BD%AE/</link>
+            <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
+            <guid>https://A1ph4x.github.io/categories/%E5%B7%A5%E5%85%B7%E9%85%8D%E7%BD%AE/</guid>
+            <description></description>
+        </item><item>
             <title>CTF</title>
-            <link>https://A1ph4x.gihub.io/categories/ctf/</link>
+            <link>https://A1ph4x.github.io/categories/ctf/</link>
             <pubDate>Thu, 04 Jun 2026 00:00:00 +0000</pubDate>
-            <guid>https://A1ph4x.gihub.io/categories/ctf/</guid>
+            <guid>https://A1ph4x.github.io/categories/ctf/</guid>
             <description></description>
         </item><item>
             <title>应急响应</title>
-            <link>https://A1ph4x.gihub.io/categories/%E5%BA%94%E6%80%A5%E5%93%8D%E5%BA%94/</link>
+            <link>https://A1ph4x.github.io/categories/%E5%BA%94%E6%80%A5%E5%93%8D%E5%BA%94/</link>
             <pubDate>Sun, 01 Feb 2026 00:00:00 +0000</pubDate>
-            <guid>https://A1ph4x.gihub.io/categories/%E5%BA%94%E6%80%A5%E5%93%8D%E5%BA%94/</guid>
+            <guid>https://A1ph4x.github.io/categories/%E5%BA%94%E6%80%A5%E5%93%8D%E5%BA%94/</guid>
             <description></description>
         </item><item>
             <title>文档</title>
-            <link>https://A1ph4x.gihub.io/categories/documentation/</link>
+            <link>https://A1ph4x.github.io/categories/documentation/</link>
             <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-            <guid>https://A1ph4x.gihub.io/categories/documentation/</guid>
+            <guid>https://A1ph4x.github.io/categories/documentation/</guid>
             <description></description>
         </item></channel>
 </rss>

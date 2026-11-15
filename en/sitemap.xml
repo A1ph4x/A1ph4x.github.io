@@ -3,148 +3,148 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://A1ph4x.gihub.io/en/</loc>
+    <loc>https://A1ph4x.github.io/en/</loc>
     <lastmod>2026-02-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="https://A1ph4x.gihub.io/"
+                href="https://A1ph4x.github.io/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://A1ph4x.gihub.io/en/"
+                href="https://A1ph4x.github.io/en/"
                 />
   </url><url>
-    <loc>https://A1ph4x.gihub.io/en/tags/blog/</loc>
+    <loc>https://A1ph4x.github.io/en/tags/blog/</loc>
     <lastmod>2026-02-01T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://A1ph4x.gihub.io/en/categories/</loc>
-    <lastmod>2026-02-01T00:00:00+00:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://A1ph4x.gihub.io/categories/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://A1ph4x.gihub.io/en/categories/"
-                />
-  </url><url>
-    <loc>https://A1ph4x.gihub.io/en/categories/documentation/</loc>
+    <loc>https://A1ph4x.github.io/en/categories/</loc>
     <lastmod>2026-02-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="https://A1ph4x.gihub.io/categories/documentation/"
+                href="https://A1ph4x.github.io/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://A1ph4x.gihub.io/en/categories/documentation/"
+                href="https://A1ph4x.github.io/en/categories/"
                 />
   </url><url>
-    <loc>https://A1ph4x.gihub.io/en/p/my-first-post/</loc>
+    <loc>https://A1ph4x.github.io/en/categories/documentation/</loc>
     <lastmod>2026-02-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="https://A1ph4x.gihub.io/p/crypto/"
+                href="https://A1ph4x.github.io/categories/documentation/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://A1ph4x.gihub.io/en/p/my-first-post/"
+                href="https://A1ph4x.github.io/en/categories/documentation/"
                 />
   </url><url>
-    <loc>https://A1ph4x.gihub.io/en/post/</loc>
+    <loc>https://A1ph4x.github.io/en/p/my-first-post/</loc>
     <lastmod>2026-02-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="https://A1ph4x.gihub.io/post/"
+                href="https://A1ph4x.github.io/p/crypto/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://A1ph4x.gihub.io/en/post/"
+                href="https://A1ph4x.github.io/en/p/my-first-post/"
                 />
   </url><url>
-    <loc>https://A1ph4x.gihub.io/en/tags/</loc>
+    <loc>https://A1ph4x.github.io/en/post/</loc>
     <lastmod>2026-02-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="https://A1ph4x.gihub.io/tags/"
+                href="https://A1ph4x.github.io/post/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://A1ph4x.gihub.io/en/tags/"
+                href="https://A1ph4x.github.io/en/post/"
                 />
   </url><url>
-    <loc>https://A1ph4x.gihub.io/en/about/</loc>
+    <loc>https://A1ph4x.github.io/en/tags/</loc>
+    <lastmod>2026-02-01T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://A1ph4x.github.io/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://A1ph4x.github.io/en/tags/"
+                />
+  </url><url>
+    <loc>https://A1ph4x.github.io/en/about/</loc>
     <lastmod>2026-01-26T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="https://A1ph4x.gihub.io/%E5%85%B3%E4%BA%8E/"
+                href="https://A1ph4x.github.io/%E5%85%B3%E4%BA%8E/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://A1ph4x.gihub.io/en/about/"
+                href="https://A1ph4x.github.io/en/about/"
                 />
   </url><url>
-    <loc>https://A1ph4x.gihub.io/en/page/</loc>
+    <loc>https://A1ph4x.github.io/en/page/</loc>
     <lastmod>2026-01-26T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="https://A1ph4x.gihub.io/page/"
+                href="https://A1ph4x.github.io/page/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://A1ph4x.gihub.io/en/page/"
+                href="https://A1ph4x.github.io/en/page/"
                 />
   </url><url>
-    <loc>https://A1ph4x.gihub.io/en/archives/</loc>
+    <loc>https://A1ph4x.github.io/en/archives/</loc>
     <lastmod>2019-05-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="https://A1ph4x.gihub.io/archives/"
+                href="https://A1ph4x.github.io/archives/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://A1ph4x.gihub.io/en/archives/"
+                href="https://A1ph4x.github.io/en/archives/"
                 />
   </url><url>
-    <loc>https://A1ph4x.gihub.io/en/links/</loc>
+    <loc>https://A1ph4x.github.io/en/links/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="https://A1ph4x.gihub.io/%E9%93%BE%E6%8E%A5/"
+                href="https://A1ph4x.github.io/%E9%93%BE%E6%8E%A5/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://A1ph4x.gihub.io/en/links/"
+                href="https://A1ph4x.github.io/en/links/"
                 />
   </url><url>
-    <loc>https://A1ph4x.gihub.io/en/search/</loc>
+    <loc>https://A1ph4x.github.io/en/search/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="zh-cn"
-                href="https://A1ph4x.gihub.io/search/"
+                href="https://A1ph4x.github.io/search/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="https://A1ph4x.gihub.io/en/search/"
+                href="https://A1ph4x.github.io/en/search/"
                 />
   </url>
 </urlset>

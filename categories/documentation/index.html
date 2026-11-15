@@ -5,20 +5,20 @@
 <title>文档</title>
 
 
-<link rel="canonical" href="https://A1ph4x.gihub.io/categories/documentation/">
+<link rel="canonical" href="https://A1ph4x.github.io/categories/documentation/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap">
 
 
-<link rel="stylesheet" href="/scss/style.min.8bba8e02dc173d25b7e5b9af53061f53bca55b543c7dc047d06087086eaa8ac3.css"><meta property='og:title' content="文档">
+<link rel="stylesheet" href="/scss/style.min.60c0da4d53e92c1ce251356dd0eedf8b4b3d7d7b46f4a1e9be7949e89eadbf30.css"><meta property='og:title' content="文档">
 <meta property='og:description' content="主题功能与语法说明相关文章">
-<meta property='og:url' content='https://A1ph4x.gihub.io/categories/documentation/'>
+<meta property='og:url' content='https://A1ph4x.github.io/categories/documentation/'>
 <meta property='og:site_name' content='A1ph4x'>
-<meta property='og:type' content='website'><meta property='og:updated_time' content=' 2026-06-04T00:00:00&#43;00:00 '/>
+<meta property='og:type' content='website'><meta property='og:updated_time' content=' 2026-11-12T00:00:00&#43;00:00 '/>
 <meta name="twitter:title" content="文档">
-<meta name="twitter:description" content="主题功能与语法说明相关文章"><link rel="alternate" type="application/rss&#43;xml" href="https://A1ph4x.gihub.io/categories/documentation/index.xml">
+<meta name="twitter:description" content="主题功能与语法说明相关文章"><link rel="alternate" type="application/rss&#43;xml" href="https://A1ph4x.github.io/categories/documentation/index.xml">
     <link rel="shortcut icon" href="/img/avatar.png" />
 
     </head>
@@ -341,7 +341,7 @@
                     <a href="/archives/#2026">
                         
                             <span class="year">2026</span>
-                            <span class="count">2</span>
+                            <span class="count">4</span>
                         
                     </a> 
                 </div>
@@ -379,6 +379,10 @@
                 CTF
             </a>
         
+            <a href="/categories/%E5%B7%A5%E5%85%B7%E9%85%8D%E7%BD%AE/">
+                工具配置
+            </a>
+        
             <a href="/categories/%E5%BA%94%E6%80%A5%E5%93%8D%E5%BA%94/">
                 应急响应
             </a>
@@ -413,6 +417,22 @@
         
             <a href="/tags/ctf/">
                 CTF
+            </a>
+        
+            <a href="/tags/ohmyposh/">
+                OhMyPosh
+            </a>
+        
+            <a href="/tags/powershell/">
+                PowerShell
+            </a>
+        
+            <a href="/tags/terminal/">
+                Terminal
+            </a>
+        
+            <a href="/tags/windows/">
+                Windows
             </a>
         
             <a href="/tags/%E5%BA%94%E6%80%A5%E5%93%8D%E5%BA%94/">
@@ -536,11 +556,12 @@
         display: none;
         position: fixed;
         bottom: 30px;
-        z-index: 99;
+        right: 24px;
+        z-index: 42;
         cursor: pointer;
         width: 30px;
         height: 30px;
-        background-image: url(https://A1ph4x.gihub.io/icons/backTop.svg);
+        background-image: url(https://A1ph4x.github.io/icons/backTop.svg);
     }
 </style>
 
@@ -556,7 +577,7 @@
         let btn = document.createElement("div");
         btn.id = "backTopBtn";
         btn.onclick = backToTop
-        rightSideBar.appendChild(btn)
+        document.body.appendChild(btn)
         
         window.onscroll = function() {
             
@@ -575,6 +596,82 @@
     }
 
     initScrollTop();
+</script>
+
+<script>
+    
+
+    (function () {
+        var drawer = document.querySelector(".article-page .right-sidebar");
+        var btn = document.querySelector(".toc-toggle");
+        if (!drawer || !btn || !drawer.querySelector(".widget--toc")) {
+            return;
+        }
+
+        var pinned = false;
+        var hideTimer = null;
+
+        function open() {
+            document.body.classList.remove("toc-closed");
+            btn.setAttribute("aria-expanded", "true");
+        }
+
+        function close() {
+            document.body.classList.add("toc-closed");
+            btn.setAttribute("aria-expanded", "false");
+        }
+
+        
+        btn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            if (document.body.classList.contains("toc-closed")) {
+                pinned = true;
+                open();
+            } else {
+                pinned = false;
+                close();
+            }
+        });
+
+        
+        drawer.addEventListener("mouseenter", function () {
+            clearTimeout(hideTimer);
+            open();
+        });
+        drawer.addEventListener("mouseleave", function () {
+            if (pinned) {
+                return;
+            }
+            clearTimeout(hideTimer);
+            hideTimer = setTimeout(close, 600);
+        });
+
+        
+        var lastY = window.scrollY;
+        window.addEventListener("scroll", function () {
+            if (Math.abs(window.scrollY - lastY) < 40) {
+                return;
+            }
+            lastY = window.scrollY;
+            if (!pinned) {
+                close();
+            }
+        }, { passive: true });
+
+        
+        document.addEventListener("click", function (e) {
+            if (!drawer.contains(e.target) && e.target !== btn) {
+                pinned = false;
+                close();
+            }
+        });
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape") {
+                pinned = false;
+                close();
+            }
+        });
+    })();
 </script>
 
 
