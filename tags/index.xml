@@ -5,7 +5,49 @@
         <description>Recent content in Tags on A1ph4x</description>
         <generator>Hugo -- gohugo.io</generator>
         <language>zh-cn</language>
-        <lastBuildDate>Thu, 12 Nov 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://A1ph4x.github.io/tags/index.xml" rel="self" type="application/rss+xml" /><item>
+        <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://A1ph4x.github.io/tags/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>Active Directory</title>
+            <link>https://A1ph4x.github.io/tags/active-directory/</link>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+            <guid>https://A1ph4x.github.io/tags/active-directory/</guid>
+            <description></description>
+        </item><item>
+            <title>Kerberos</title>
+            <link>https://A1ph4x.github.io/tags/kerberos/</link>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+            <guid>https://A1ph4x.github.io/tags/kerberos/</guid>
+            <description></description>
+        </item><item>
+            <title>NetSupport RAT</title>
+            <link>https://A1ph4x.github.io/tags/netsupport-rat/</link>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+            <guid>https://A1ph4x.github.io/tags/netsupport-rat/</guid>
+            <description></description>
+        </item><item>
+            <title>Wireshark</title>
+            <link>https://A1ph4x.github.io/tags/wireshark/</link>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+            <guid>https://A1ph4x.github.io/tags/wireshark/</guid>
+            <description></description>
+        </item><item>
+            <title>恶意样本</title>
+            <link>https://A1ph4x.github.io/tags/%E6%81%B6%E6%84%8F%E6%A0%B7%E6%9C%AC/</link>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+            <guid>https://A1ph4x.github.io/tags/%E6%81%B6%E6%84%8F%E6%A0%B7%E6%9C%AC/</guid>
+            <description></description>
+        </item><item>
+            <title>流量分析</title>
+            <link>https://A1ph4x.github.io/tags/%E6%B5%81%E9%87%8F%E5%88%86%E6%9E%90/</link>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+            <guid>https://A1ph4x.github.io/tags/%E6%B5%81%E9%87%8F%E5%88%86%E6%9E%90/</guid>
+            <description></description>
+        </item><item>
+            <title>应急响应</title>
+            <link>https://A1ph4x.github.io/tags/%E5%BA%94%E6%80%A5%E5%93%8D%E5%BA%94/</link>
+            <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+            <guid>https://A1ph4x.github.io/tags/%E5%BA%94%E6%80%A5%E5%93%8D%E5%BA%94/</guid>
+            <description></description>
+        </item><item>
             <title>OhMyPosh</title>
             <link>https://A1ph4x.github.io/tags/ohmyposh/</link>
             <pubDate>Thu, 12 Nov 2026 00:00:00 +0000</pubDate>
@@ -34,12 +76,6 @@
             <link>https://A1ph4x.github.io/tags/ctf/</link>
             <pubDate>Thu, 04 Jun 2026 00:00:00 +0000</pubDate>
             <guid>https://A1ph4x.github.io/tags/ctf/</guid>
-            <description></description>
-        </item><item>
-            <title>应急响应</title>
-            <link>https://A1ph4x.github.io/tags/%E5%BA%94%E6%80%A5%E5%93%8D%E5%BA%94/</link>
-            <pubDate>Sun, 01 Feb 2026 00:00:00 +0000</pubDate>
-            <guid>https://A1ph4x.github.io/tags/%E5%BA%94%E6%80%A5%E5%93%8D%E5%BA%94/</guid>
             <description></description>
         </item></channel>
 </rss>
